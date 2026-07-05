@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { hero, mobilehero } from "../../assets/images";
+import { hero, exterior3, mobilehero } from "../../assets/images";
 
 export default function HeroSection() {
   const [heroLoaded, setHeroLoaded] = useState(false);
@@ -20,7 +20,7 @@ export default function HeroSection() {
       <picture className="absolute inset-0 h-full w-full">
         <source media="(max-width: 640px)" srcSet={mobilehero} />
         <img
-          src={hero}
+          src={exterior3}
           alt="Superstar yacht cruising on open water"
           fetchPriority="high"
           loading="eager"
@@ -29,7 +29,7 @@ export default function HeroSection() {
           width={1920}
           height={1080}
           onLoad={() => setHeroLoaded(true)}
-          className="h-full w-full object-cover"
+          className="h-full w-full object-cover scale-x-[-1]"
         />
       </picture>
 

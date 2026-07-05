@@ -1,4 +1,4 @@
-import { fullday1, fullday2, fullday3 } from "../../assets/images";
+import { fullday1, fullday2, fullday3, gallery30 } from "../../assets/images";
 
 export default function FullDayExperience() {
   const arrowStyles = `
@@ -84,7 +84,7 @@ export default function FullDayExperience() {
                 {/* 60% column (hero image) */}
                 <div className="group col-span-7 h-[560px] overflow-hidden rounded-lg">
                   <img
-                    src={fullday3}
+                    src={gallery30}
                     alt="Superyacht cruising in open water"
                     loading="lazy"
                     decoding="async"

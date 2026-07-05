@@ -55,6 +55,8 @@ import aquabanaPackage from "./aquabanaPackage.webp"
 import aquabanaPackageMobile from "./aquabanaPackageMobile.webp"
 import galleryHero from "./galleryHero.webp"
 import exterior3 from "./exterior-3.webp"
+import gallery30 from "./gallery30.webp"
+import gallery35 from "./gallery35.webp"
 
 
 export {
@@ -97,6 +99,8 @@ export {
     fullday1,
     fullday2,
     fullday3,
+    gallery30,
+    gallery35,
 
     //7 Day Page Hover Section
     hover1,

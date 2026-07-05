@@ -1,4 +1,4 @@
-import { ownthemoment } from "../../assets/images";
+import { gallery30, gallery35, ownthemoment } from "../../assets/images";
 
 export default function OwnTheMoment() {
   return (
@@ -27,7 +27,7 @@ export default function OwnTheMoment() {
               {/* Main image */}
               <div className="relative z-10 overflow-hidden bg-white" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="900">
                 <img
-                  src={ownthemoment}
+                  src={gallery35}
                   alt="Superstar yacht cruising"
                   loading="lazy"
                   decoding="async"
