@@ -1,0 +1,15 @@
+.built { background: var(--pale); display: grid; grid-template-columns: 1fr 1fr; gap: 9%; align-items: center; }
+.built .photo { height: 590px; }
+.built h2 { margin-bottom: 30px; }
+.built p { color: var(--muted); margin-bottom: 20px; }
+.built .button { margin-top: 18px; }
+
+@media (max-width: 1100px) {
+  .built { gap: 6%; }
+  .built .photo { height: 540px; }
+}
+
+@media (max-width: 760px) {
+  .built { grid-template-columns: 1fr; gap: 35px; }
+  .built .photo { height: 420px; grid-row: 2; }
+}

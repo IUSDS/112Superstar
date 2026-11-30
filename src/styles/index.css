@@ -1,0 +1,8 @@
+/*
+ * Global stylesheet entry. Imported first in main.jsx so that component and
+ * page stylesheets (imported by their components) always come later in the
+ * cascade and can refine these defaults.
+ */
+@import "./tokens.css";
+@import "./base.css";
+@import "./primitives.css";

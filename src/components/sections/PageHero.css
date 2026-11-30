@@ -1,0 +1,83 @@
+/* Home hero ---------------------------------------------------------------- */
+.hero {
+  position: relative;
+  height: 100svh;
+  min-height: 720px;
+  max-height: 1150px;
+  background: var(--navy);
+  color: #fff;
+  overflow: hidden;
+}
+.hero-photo,
+.hero-video,
+.hero-shade { position: absolute; inset: 0; }
+
+/* Background film: covers the photo once it is actually playing. */
+.hero-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease;
+  pointer-events: none;
+}
+.hero-video.is-playing { opacity: 1; }
+.hero-photo { animation: hero-opening 1.8s ease both; object-position: center 46%; }
+.hero-photo.is-mirrored { transform: scaleX(-1); animation-name: hero-opening-mirrored; }
+.hero-shade {
+  background: linear-gradient(
+    180deg,
+    rgba(7, 26, 45, .35) 0%,
+    rgba(7, 26, 45, .06) 24%,
+    rgba(6, 25, 43, .28) 45%,
+    rgba(6, 25, 43, .83) 100%
+  );
+}
+.hero-content { position: absolute; left: 4.7%; right: 4.7%; bottom: 65px; }
+.hero-content h1 { max-width: 1000px; }
+.hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 35px;
+  margin-top: 28px;
+}
+.hero-bottom p { max-width: 580px; color: var(--on-photo); font-size: 17px; }
+.hero-bottom .rate-disclaimer { color: var(--on-photo); margin: 12px 0 0; font-size: 13px; max-width: 580px; }
+.hero-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+
+@keyframes hero-opening {
+  from { transform: scale(1.05); }
+  to { transform: scale(1); }
+}
+@keyframes hero-opening-mirrored {
+  from { transform: scale(-1.05, 1.05); }
+  to { transform: scale(-1, 1); }
+}
+
+@media (max-width: 1100px) {
+  .hero { min-height: 720px; }
+  .hero-bottom { align-items: flex-start; }
+  .hero-bottom p { max-width: 50%; }
+}
+
+@media (max-width: 760px) {
+  .hero { height: 94svh; min-height: 730px; max-height: none; }
+  .hero-content { left: 6%; right: 6%; bottom: 40px; }
+  .hero-content h1 { font-size: clamp(42px, 9.9vw, 70px); letter-spacing: -.045em; }
+  .hero-bottom { flex-direction: column; gap: 25px; margin-top: 22px; }
+  .hero-bottom p { max-width: 100%; font-size: 15px; }
+  .hero-bottom .rate-disclaimer { font-size: 12px; }
+  .hero-actions { gap: 8px; }
+  .hero-content .eyebrow { font-size: 10px; margin-bottom: 18px; }
+}
+
+/* Inner-page hero (must follow the rules above to override them) ---------- */
+.subhero { height: 78svh; min-height: 600px; }
+.subhero .hero-content { bottom: 58px; }
+.subhero h1 { max-width: 950px; }
+
+@media (max-width: 760px) {
+  .subhero { height: 78svh; min-height: 590px; }
+  .subhero h1 { font-size: 47px; }
+}

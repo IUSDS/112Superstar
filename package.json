@@ -1,22 +1,20 @@
 {
   "name": "superstar-ius",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs",
+    "build:client": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "gallery:import": "node scripts/import-gallery.mjs"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.2.1",
-    "aos": "^2.3.4",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "react-helmet": "^6.1.0",
-    "react-router-dom": "^7.13.1",
-    "tailwindcss": "^4.2.1"
+    "react-router-dom": "^7.13.1"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
@@ -28,6 +26,7 @@
     "eslint-plugin-react-refresh": "^0.4.24",
     "globals": "^16.5.0",
     "sharp": "^0.35.1",
-    "vite": "^7.3.1"
+    "vite": "^7.3.1",
+    "vite-imagetools": "^10.0.1"
   }
 }

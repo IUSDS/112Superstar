@@ -1,0 +1,17 @@
+.guest-capacity {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px 42px;
+  padding: 20px 5%;
+  background: var(--pale);
+  color: var(--navy);
+  font-size: 14px;
+  border-bottom: 1px solid var(--line);
+}
+.guest-capacity strong { font-weight: 500; }
+
+@media (max-width: 760px) {
+  .guest-capacity { justify-content: flex-start; gap: 8px; font-size: 13px; }
+  .guest-capacity span { width: 100%; }
+}

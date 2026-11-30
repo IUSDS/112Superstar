@@ -1,0 +1,17 @@
+.feature-split { display: grid; grid-template-columns: 1fr 1fr; gap: 9%; align-items: center; }
+.feature-split > .photo { height: 560px; }
+.feature-split > div > p { color: var(--muted); }
+
+.detail-block { border-top: 1px solid var(--line); margin-top: 26px; padding-top: 20px; }
+.detail-block h3 { font-size: 22px; margin-bottom: 7px; }
+
+.chef-price-note { margin: 24px 0; color: var(--muted); font-size: 14px; }
+
+@media (max-width: 1000px) {
+  .feature-split { gap: 5%; }
+}
+
+@media (max-width: 760px) {
+  .feature-split { grid-template-columns: 1fr; gap: 35px; }
+  .feature-split > .photo { height: 380px; grid-row: 2; }
+}

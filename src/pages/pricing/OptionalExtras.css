@@ -1,0 +1,18 @@
+.navy-section { background: var(--navy); color: #fff; }
+.navy-section .eyebrow,
+.navy-section p { color: var(--on-navy); }
+
+.upgrade-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.upgrade-grid article { border: 1px solid #ffffff38; border-radius: 8px; padding: 27px; min-height: 310px; }
+.upgrade-grid h3 { font-size: 25px; margin: 8px 0 12px; }
+.upgrade-grid p { font-size: 14px; color: var(--on-navy); }
+
+.extras-note { font-size: 14px; margin-top: 30px; color: var(--on-navy); }
+
+@media (max-width: 1000px) {
+  .upgrade-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 760px) {
+  .upgrade-grid { grid-template-columns: 1fr; }
+}

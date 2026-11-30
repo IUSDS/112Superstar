@@ -1,0 +1,24 @@
+.closing {
+  position: relative;
+  min-height: 660px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  padding: 100px 5%;
+  overflow: hidden;
+}
+.closing > .photo { position: absolute; inset: 0; border-radius: 0; }
+.closing::after { content: ''; position: absolute; inset: 0; background: #0a203c99; }
+.closing-copy { position: relative; z-index: 1; max-width: 850px; }
+.closing h2 { font-size: clamp(40px, 4.7vw, 70px); margin-bottom: 28px; }
+.closing p { margin: 0 auto 25px; color: #e2eaf2; }
+.closing h3 { font-size: 23px; letter-spacing: -.02em; margin-bottom: 25px; }
+
+.compact-closing { min-height: 540px; }
+
+@media (max-width: 760px) {
+  .closing { min-height: 610px; padding: 75px 6%; }
+  .compact-closing { min-height: 570px; }
+}

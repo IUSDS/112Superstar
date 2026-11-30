@@ -1,0 +1,14 @@
+.day-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+.day-grid .photo { height: 265px; }
+.day-grid p { color: var(--muted); font-size: 15px; }
+
+.day-title { display: flex; justify-content: space-between; align-items: center; margin: 22px 0 13px; }
+.day-title span { font-size: 12px; color: var(--muted); letter-spacing: .12em; }
+
+.card-heading { margin: 20px 0 10px; font-size: 28px; }
+
+@media (max-width: 760px) {
+  .day-grid { grid-template-columns: 1fr; gap: 35px; }
+  .day-grid .photo { height: 270px; }
+  .day-grid p { font-size: 16px; }
+}

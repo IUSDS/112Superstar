@@ -1,0 +1,22 @@
+.ultimate-trips .section-head > p { max-width: 430px; }
+
+.ultimate-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
+.ultimate-card { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.ultimate-card > img { height: 280px; }
+.ultimate-card > div { padding: 30px; }
+.ultimate-card h3 { font-size: 32px; margin-bottom: 16px; }
+.ultimate-card p { color: var(--muted); margin-bottom: 20px; }
+.ultimate-card .eyebrow { font-size: 12px; margin-bottom: 15px; }
+.ultimate-card .textlink {
+  background: none;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  color: var(--blue);
+  text-align: left;
+}
+
+@media (max-width: 760px) {
+  .ultimate-grid { grid-template-columns: 1fr; gap: 30px; }
+  .ultimate-card > img { height: 230px; }
+  .ultimate-card > div { padding: 24px; }
+}

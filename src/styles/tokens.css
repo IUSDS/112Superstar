@@ -1,0 +1,27 @@
+/* Superstar design tokens: the single source of truth for the theme. */
+:root {
+  /* Brand palette */
+  --navy: #12294b;
+  --navy-deep: #0d203b;
+  --blue: #214e7e;
+  --blue-dark: #102f51;
+  --pale: #eaf0f6;
+
+  /* Text & lines */
+  --ink: #1b2a48;
+  --muted: #5e6c82; /* design #627086, deepened slightly to meet WCAG AA (4.5:1) on --pale */
+  --line: #d5dee8;
+  --on-navy: #c4d2e1;
+  --on-navy-footer: #bdc9d8;
+  --on-photo: #f1f4f6;
+
+  /* Surfaces */
+  --photo-bg: #dbe4eb;
+  --overlay: #07172d;
+
+  /* Focus ring */
+  --focus: #67a5ce;
+
+  /* Typography */
+  --font-sans: "Onest", Arial, sans-serif;
+}

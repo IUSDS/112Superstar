@@ -1,0 +1,87 @@
+/* Fixed bar: transparent over the hero, solid white once scrolled. */
+.nav {
+  position: fixed;
+  z-index: 10;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 94px;
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  padding: 0 4.7%;
+  color: #fff;
+  /* Faint top shade keeps white nav text legible over bright hero skies. */
+  background-color: transparent;
+  background-image: linear-gradient(180deg, rgba(7, 26, 45, .22), rgba(7, 26, 45, 0));
+  transition: background-color .3s ease, box-shadow .3s ease;
+}
+.nav .brand,
+.navlinks > a { color: #fff; text-shadow: 0 1px 10px #07172d55; transition: color .3s ease, opacity .2s ease; }
+
+.navlinks { display: flex; align-items: center; gap: 30px; margin: auto; font-size: 14px; }
+.navlinks > a:hover { opacity: .72; }
+
+.navright { display: flex; gap: 22px; align-items: center; font-size: 13px; }
+.navright .button {
+  background: transparent;
+  border: 1px solid #ffffff80;
+  border-radius: 3px;
+  padding: 12px 20px;
+  color: #fff;
+  transition: background .25s, border-color .3s, color .3s;
+}
+.navright .button:hover { background: #ffffff15; transform: none; }
+
+.menu-button { display: none; background: none; border: 0; color: #fff; padding: 10px; transition: color .3s ease; }
+
+/* Scrolled state: white bar, dark navy text */
+.nav.is-scrolled {
+  background-color: #fff;
+  background-image: none;
+  box-shadow: 0 1px 0 var(--line), 0 10px 30px rgba(18, 41, 75, .06);
+}
+.nav.is-scrolled .brand,
+.nav.is-scrolled .navlinks > a { color: var(--navy); text-shadow: none; }
+.nav.is-scrolled .navright .button { border-color: rgba(18, 41, 75, .35); color: var(--navy); }
+.nav.is-scrolled .navright .button:hover { background: var(--pale); }
+.nav.is-scrolled .menu-button { color: var(--navy); }
+
+@media (min-width: 1600px) {
+  .nav {
+    padding-left: max(5%, calc((100vw - 1500px) / 2));
+    padding-right: max(5%, calc((100vw - 1500px) / 2));
+  }
+}
+
+@media (max-width: 1100px) {
+  .nav { gap: 20px; padding: 0 4%; }
+  .navlinks { gap: 18px; }
+  .navright { gap: 14px; }
+  .navright .button { display: none; }
+}
+
+@media (max-width: 760px) {
+  .nav { height: 78px; justify-content: space-between; }
+  .navlinks {
+    display: none;
+    position: absolute;
+    top: 78px;
+    left: 0;
+    right: 0;
+    background: #12294bf5;
+    padding: 25px;
+    flex-direction: column;
+    align-items: flex-start;
+    border-top: 1px solid #ffffff25;
+  }
+  .navlinks.open { display: flex; }
+  .navlinks > a { text-shadow: none; }
+  .nav.is-scrolled .navlinks {
+    background: #fff;
+    border-top-color: var(--line);
+    box-shadow: 0 15px 20px #0c234b14;
+  }
+  .navright { margin-left: auto; font-size: 12px; }
+  .menu-button { display: block; }
+}
