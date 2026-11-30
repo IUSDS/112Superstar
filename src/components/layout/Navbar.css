@@ -77,7 +77,20 @@
   }
   .navlinks.open { display: flex; }
   .navlinks > a { text-shadow: none; }
-  .nav.is-scrolled .navlinks {
+
+  /* Menu open: the whole bar and its dropdown turn white with navy text. */
+  .nav.is-menu-open {
+    background-color: #fff;
+    background-image: none;
+    box-shadow: 0 1px 0 var(--line);
+    transition: none;
+  }
+  .nav.is-menu-open .brand,
+  .nav.is-menu-open .navlinks > a,
+  .nav.is-menu-open .menu-button { color: var(--navy); text-shadow: none; transition: none; }
+
+  .nav.is-scrolled .navlinks,
+  .nav.is-menu-open .navlinks {
     background: #fff;
     border-top-color: var(--line);
     box-shadow: 0 15px 20px #0c234b14;

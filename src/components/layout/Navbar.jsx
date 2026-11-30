@@ -36,15 +36,18 @@ function useScrolledPast(threshold) {
 
 /**
  * Fixed navigation: transparent with white text over each page's hero, then
- * a white bar with navy text once the visitor scrolls.
+ * a white bar with navy text once the visitor scrolls. On mobile, opening
+ * the menu turns the bar and its dropdown white as well.
  */
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const scrolled = useScrolledPast(SCROLL_THRESHOLD);
   const closeMenu = () => setMenuOpen(false);
 
+  const classes = ["nav", scrolled && "is-scrolled", menuOpen && "is-menu-open"].filter(Boolean).join(" ");
+
   return (
-    <header className={scrolled ? "nav is-scrolled" : "nav"}>
+    <header className={classes}>
       <Link className="brand" to="/" onClick={closeMenu}>
         {SITE.brand}
       </Link>

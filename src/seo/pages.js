@@ -7,9 +7,9 @@
 //   alt    → description of the image
 
 const HOME_OG = {
-  file: "home.jpg",
-  source: "src/assets/images/yacht-underway.png",
-  alt: "Superstar, a 112-foot yacht, cruising the open Gulf",
+  file: "superstar-yacht.jpg",
+  source: "src/assets/images/exterior-7.webp",
+  alt: "Guests relaxing on the bow of Superstar, a 112-foot yacht, at anchor on Florida’s Gulf Coast",
 };
 
 export const PAGE_META = {
