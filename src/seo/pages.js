@@ -7,7 +7,7 @@
 //   alt    → description of the image
 
 const HOME_OG = {
-  file: "superstar-yacht.jpg",
+  file: "superstaryacht.jpg",
   source: "src/assets/images/exterior-7.webp",
   alt: "Guests relaxing on the bow of Superstar, a 112-foot yacht, at anchor on Florida’s Gulf Coast",
 };

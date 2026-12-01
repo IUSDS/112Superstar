@@ -151,7 +151,7 @@ happens earlier is held until the script is ready, so the popup still opens.
 ## SEO
 
 - Canonical origin: `SITE.url` in `src/config/site.js`
-  (`https://www.superstar-yacht.com`; the bare domain redirects there).
+  (`https://www.superstaryacht.com`; the bare domain redirects there).
 - Titles, descriptions, canonical paths and social share images: `src/seo/pages.js`.
   Each page's share image (`og.source`) is cropped to a 1200×630 JPEG at build
   time and served from `/og/<file>`, with Open Graph and Twitter tags.

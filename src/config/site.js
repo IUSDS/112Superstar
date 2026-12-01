@@ -6,8 +6,8 @@ export const SITE = {
   name: "Superstar",
   brand: "KOKOMO YACHTS",
   tagline: "Your week. Your yacht. Your Gulf Coast.",
-  // Canonical production origin (superstar-yacht.com redirects here).
-  url: "https://www.superstar-yacht.com",
+  // Canonical production origin (superstaryacht.com redirects here).
+  url: "https://www.superstaryacht.com",
   location: "Sarasota, Florida",
   phone: { label: "(941) 304-5789", href: "tel:+19413045789" },
   email: { label: "info@kokomocharters.com", href: "mailto:info@kokomocharters.com" },
